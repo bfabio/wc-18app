@@ -1,13 +1,12 @@
-# This repository adheres to the publiccode.yml standard by including this 
+# This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.4.0'
+publiccodeYmlVersion: '0'
 categories:
   - e-commerce
 description:
   it:
-    documentation: 'https://ilghera.com/documentation/wc-carta-docente-18app/'
     features:
       - Carica il tuo certificato .pem
       - Abbina le categorie WooCommerce agli ambiti d'acquisto di 18app
@@ -17,13 +16,13 @@ description:
       - (Premium) Generazione certificato .pem
       - (Premium) Conversione valore buono 18app in voucher WooCommerce
       - (Premium) Mostra il metodo di pagamento solo se i prodotti a carrello sono acquistabili con 18app
-      - (Premium) Opzione ordini in sospeso con validazione buoni 18app solo a completamento manuale dell'ordine 
+      - (Premium) Opzione ordini in sospeso con validazione buoni 18app solo a completamento manuale dell'ordine
     longDescription: |
       Ogni diciottenne, in Italia, ha a disposizione un _Bonus Cultura_  del
 
-      valore di € 500 da spendere in cinema, musica e concerti, eventi 
+      valore di € 500 da spendere in cinema, musica e concerti, eventi
 
-      culturali, libri, musei, monumenti e parchi, teatro e danza, corsi di 
+      culturali, libri, musei, monumenti e parchi, teatro e danza, corsi di
 
       musica, di teatro o di lingua straniera.
 
@@ -61,7 +60,7 @@ description:
       per acquistare beni della stessa tipologia per i quali sono stati creati.
 
 
-      Impostando queste categorie con lo strumento dedicato, **Woocommerce 18app** 
+      Impostando queste categorie con lo strumento dedicato, **Woocommerce 18app**
       effettuerà un controllo nella fase di checkout, avvisando se
 
       necessario l'utente della mancata corrispondenza.
@@ -104,22 +103,9 @@ description:
 developmentStatus: stable
 intendedAudience:
   countries:
-    - it
-it:
-  conforme:
-    gdpr: false
-    lineeGuidaDesign: false
-    misureMinimeSicurezza: false
-    modelloInteroperabilita: false
-  countryExtensionVersion: '0.2'
-  piattaforme:
-    anpr: false
-    cie: false
-    pagopa: false
-    spid: false
+    - IT
 legal:
   license: GPL-3.0-only
-  repoOwner: ilGhera | WordPress Development
 localisation:
   availableLanguages:
     - it
@@ -137,4 +123,3 @@ releaseDate: '2025-06-12'
 softwareType: addon
 softwareVersion: 1.4.1
 url: 'https://github.com/ilGhera/wc-18app'
-
